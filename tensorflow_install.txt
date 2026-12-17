@@ -1,0 +1,210 @@
+(base) tdird@tdird-LC-F4572:~$ conda create -n tf tensorflow
+Collecting package metadata (current_repodata.json): done
+Solving environment: failed with repodata from current_repodata.json, will retry with next repodata source.
+Collecting package metadata (repodata.json): done
+Solving environment: done
+
+## Package Plan ##
+
+  environment location: /home/tdird/anaconda3/envs/tf
+
+  added / updated specs:
+    - tensorflow
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    _tflow_select-2.3.0        |            eigen           3 KB
+    absl-py-0.11.0             |   py38h06a4308_0         173 KB
+    aiohttp-3.6.3              |   py38h7b6447c_0         553 KB
+    astunparse-1.6.3           |             py_0          17 KB
+    async-timeout-3.0.1        |           py38_0          12 KB
+    blinker-1.4                |           py38_0          22 KB
+    brotlipy-0.7.0             |py38h27cfd23_1003         323 KB
+    c-ares-1.17.1              |       h27cfd23_0         108 KB
+    cachetools-4.1.1           |             py_0          12 KB
+    certifi-2020.11.8          |   py38h06a4308_0         147 KB
+    cffi-1.14.3                |   py38h261ae71_2         230 KB
+    chardet-3.0.4              |py38h06a4308_1003         175 KB
+    cryptography-3.2.1         |   py38h3c74f83_1         574 KB
+    gast-0.3.3                 |             py_0          14 KB
+    google-auth-1.23.0         |     pyhd3eb1b0_0          61 KB
+    google-auth-oauthlib-0.4.2 |     pyhd3eb1b0_2          18 KB
+    google-pasta-0.2.0         |             py_0          46 KB
+    grpcio-1.31.0              |   py38hf8bcb03_0         2.0 MB
+    h5py-2.10.0                |   py38hd6299e0_1         948 KB
+    hdf5-1.10.6                |       hb1b8bf9_0         3.7 MB
+    keras-preprocessing-1.1.0  |             py_1          37 KB
+    libprotobuf-3.13.0.1       |       hd408876_0         2.0 MB
+    markdown-3.3.3             |   py38h06a4308_0         126 KB
+    multidict-4.7.6            |   py38h7b6447c_1          67 KB
+    oauthlib-3.1.0             |             py_0          91 KB
+    opt_einsum-3.1.0           |             py_0          54 KB
+    protobuf-3.13.0.1          |   py38he6710b0_1         636 KB
+    pyasn1-0.4.8               |             py_0          57 KB
+    pyasn1-modules-0.2.8       |             py_0          72 KB
+    pyjwt-1.7.1                |           py38_0          33 KB
+    pyopenssl-19.1.0           |     pyhd3eb1b0_1          52 KB
+    pysocks-1.7.1              |   py38h06a4308_0          31 KB
+    requests-oauthlib-1.3.0    |             py_0          23 KB
+    rsa-4.6                    |             py_0          26 KB
+    tensorboard-2.3.0          |     pyh4dce500_0         5.2 MB
+    tensorboard-plugin-wit-1.6.0|             py_0         630 KB
+    tensorflow-2.3.0           |eigen_py38h71ff20e_0           4 KB
+    tensorflow-base-2.3.0      |eigen_py38hb57a387_0       108.1 MB
+    tensorflow-estimator-2.3.0 |     pyheb71bc4_0         271 KB
+    termcolor-1.1.0            |           py38_1           8 KB
+    wheel-0.35.1               |     pyhd3eb1b0_0          38 KB
+    wrapt-1.12.1               |   py38h7b6447c_1          50 KB
+    yarl-1.6.2                 |   py38h7b6447c_0         136 KB
+    ------------------------------------------------------------
+                                           Total:       126.7 MB
+
+The following NEW packages will be INSTALLED:
+
+  _libgcc_mutex      pkgs/main/linux-64::_libgcc_mutex-0.1-main
+  _tflow_select      pkgs/main/linux-64::_tflow_select-2.3.0-eigen
+  absl-py            pkgs/main/linux-64::absl-py-0.11.0-py38h06a4308_0
+  aiohttp            pkgs/main/linux-64::aiohttp-3.6.3-py38h7b6447c_0
+  astunparse         pkgs/main/noarch::astunparse-1.6.3-py_0
+  async-timeout      pkgs/main/linux-64::async-timeout-3.0.1-py38_0
+  attrs              pkgs/main/noarch::attrs-20.3.0-pyhd3eb1b0_0
+  blas               pkgs/main/linux-64::blas-1.0-mkl
+  blinker            pkgs/main/linux-64::blinker-1.4-py38_0
+  brotlipy           pkgs/main/linux-64::brotlipy-0.7.0-py38h27cfd23_1003
+  c-ares             pkgs/main/linux-64::c-ares-1.17.1-h27cfd23_0
+  ca-certificates    pkgs/main/linux-64::ca-certificates-2020.10.14-0
+  cachetools         pkgs/main/noarch::cachetools-4.1.1-py_0
+  certifi            pkgs/main/linux-64::certifi-2020.11.8-py38h06a4308_0
+  cffi               pkgs/main/linux-64::cffi-1.14.3-py38h261ae71_2
+  chardet            pkgs/main/linux-64::chardet-3.0.4-py38h06a4308_1003
+  click              pkgs/main/noarch::click-7.1.2-py_0
+  cryptography       pkgs/main/linux-64::cryptography-3.2.1-py38h3c74f83_1
+  gast               pkgs/main/noarch::gast-0.3.3-py_0
+  google-auth        pkgs/main/noarch::google-auth-1.23.0-pyhd3eb1b0_0
+  google-auth-oauth~ pkgs/main/noarch::google-auth-oauthlib-0.4.2-pyhd3eb1b0_2
+  google-pasta       pkgs/main/noarch::google-pasta-0.2.0-py_0
+  grpcio             pkgs/main/linux-64::grpcio-1.31.0-py38hf8bcb03_0
+  h5py               pkgs/main/linux-64::h5py-2.10.0-py38hd6299e0_1
+  hdf5               pkgs/main/linux-64::hdf5-1.10.6-hb1b8bf9_0
+  idna               pkgs/main/noarch::idna-2.10-py_0
+  importlib-metadata pkgs/main/noarch::importlib-metadata-2.0.0-py_1
+  intel-openmp       pkgs/main/linux-64::intel-openmp-2020.2-254
+  keras-preprocessi~ pkgs/main/noarch::keras-preprocessing-1.1.0-py_1
+  ld_impl_linux-64   pkgs/main/linux-64::ld_impl_linux-64-2.33.1-h53a641e_7
+  libedit            pkgs/main/linux-64::libedit-3.1.20191231-h14c3975_1
+  libffi             pkgs/main/linux-64::libffi-3.3-he6710b0_2
+  libgcc-ng          pkgs/main/linux-64::libgcc-ng-9.1.0-hdf63c60_0
+  libgfortran-ng     pkgs/main/linux-64::libgfortran-ng-7.3.0-hdf63c60_0
+  libprotobuf        pkgs/main/linux-64::libprotobuf-3.13.0.1-hd408876_0
+  libstdcxx-ng       pkgs/main/linux-64::libstdcxx-ng-9.1.0-hdf63c60_0
+  markdown           pkgs/main/linux-64::markdown-3.3.3-py38h06a4308_0
+  mkl                pkgs/main/linux-64::mkl-2020.2-256
+  mkl-service        pkgs/main/linux-64::mkl-service-2.3.0-py38he904b0f_0
+  mkl_fft            pkgs/main/linux-64::mkl_fft-1.2.0-py38h23d657b_0
+  mkl_random         pkgs/main/linux-64::mkl_random-1.1.1-py38h0573a6f_0
+  multidict          pkgs/main/linux-64::multidict-4.7.6-py38h7b6447c_1
+  ncurses            pkgs/main/linux-64::ncurses-6.2-he6710b0_1
+  numpy              pkgs/main/linux-64::numpy-1.19.2-py38h54aff64_0
+  numpy-base         pkgs/main/linux-64::numpy-base-1.19.2-py38hfa32c7d_0
+  oauthlib           pkgs/main/noarch::oauthlib-3.1.0-py_0
+  openssl            pkgs/main/linux-64::openssl-1.1.1h-h7b6447c_0
+  opt_einsum         pkgs/main/noarch::opt_einsum-3.1.0-py_0
+  pip                pkgs/main/linux-64::pip-20.2.4-py38h06a4308_0
+  protobuf           pkgs/main/linux-64::protobuf-3.13.0.1-py38he6710b0_1
+  pyasn1             pkgs/main/noarch::pyasn1-0.4.8-py_0
+  pyasn1-modules     pkgs/main/noarch::pyasn1-modules-0.2.8-py_0
+  pycparser          pkgs/main/noarch::pycparser-2.20-py_2
+  pyjwt              pkgs/main/linux-64::pyjwt-1.7.1-py38_0
+  pyopenssl          pkgs/main/noarch::pyopenssl-19.1.0-pyhd3eb1b0_1
+  pysocks            pkgs/main/linux-64::pysocks-1.7.1-py38h06a4308_0
+  python             pkgs/main/linux-64::python-3.8.5-h7579374_1
+  readline           pkgs/main/linux-64::readline-8.0-h7b6447c_0
+  requests           pkgs/main/noarch::requests-2.24.0-py_0
+  requests-oauthlib  pkgs/main/noarch::requests-oauthlib-1.3.0-py_0
+  rsa                pkgs/main/noarch::rsa-4.6-py_0
+  scipy              pkgs/main/linux-64::scipy-1.5.2-py38h0b6359f_0
+  setuptools         pkgs/main/linux-64::setuptools-50.3.1-py38h06a4308_1
+  six                pkgs/main/linux-64::six-1.15.0-py38h06a4308_0
+  sqlite             pkgs/main/linux-64::sqlite-3.33.0-h62c20be_0
+  tensorboard        pkgs/main/noarch::tensorboard-2.3.0-pyh4dce500_0
+  tensorboard-plugi~ pkgs/main/noarch::tensorboard-plugin-wit-1.6.0-py_0
+  tensorflow         pkgs/main/linux-64::tensorflow-2.3.0-eigen_py38h71ff20e_0
+  tensorflow-base    pkgs/main/linux-64::tensorflow-base-2.3.0-eigen_py38hb57a387_0
+  tensorflow-estima~ pkgs/main/noarch::tensorflow-estimator-2.3.0-pyheb71bc4_0
+  termcolor          pkgs/main/linux-64::termcolor-1.1.0-py38_1
+  tk                 pkgs/main/linux-64::tk-8.6.10-hbc83047_0
+  urllib3            pkgs/main/noarch::urllib3-1.25.11-py_0
+  werkzeug           pkgs/main/noarch::werkzeug-1.0.1-py_0
+  wheel              pkgs/main/noarch::wheel-0.35.1-pyhd3eb1b0_0
+  wrapt              pkgs/main/linux-64::wrapt-1.12.1-py38h7b6447c_1
+  xz                 pkgs/main/linux-64::xz-5.2.5-h7b6447c_0
+  yarl               pkgs/main/linux-64::yarl-1.6.2-py38h7b6447c_0
+  zipp               pkgs/main/noarch::zipp-3.4.0-pyhd3eb1b0_0
+  zlib               pkgs/main/linux-64::zlib-1.2.11-h7b6447c_3
+
+
+Proceed ([y]/n)? y
+
+
+Downloading and Extracting Packages
+google-auth-oauthlib | 18 KB     | ##################################### | 100% 
+pysocks-1.7.1        | 31 KB     | ##################################### | 100% 
+tensorflow-2.3.0     | 4 KB      | ##################################### | 100% 
+certifi-2020.11.8    | 147 KB    | ##################################### | 100% 
+termcolor-1.1.0      | 8 KB      | ##################################### | 100% 
+cffi-1.14.3          | 230 KB    | ##################################### | 100% 
+libprotobuf-3.13.0.1 | 2.0 MB    | ##################################### | 100% 
+yarl-1.6.2           | 136 KB    | ##################################### | 100% 
+cryptography-3.2.1   | 574 KB    | ##################################### | 100% 
+absl-py-0.11.0       | 173 KB    | ##################################### | 100% 
+aiohttp-3.6.3        | 553 KB    | ##################################### | 100% 
+astunparse-1.6.3     | 17 KB     | ##################################### | 100% 
+requests-oauthlib-1. | 23 KB     | ##################################### | 100% 
+rsa-4.6              | 26 KB     | ##################################### | 100% 
+pyasn1-modules-0.2.8 | 72 KB     | ##################################### | 100% 
+wheel-0.35.1         | 38 KB     | ##################################### | 100% 
+opt_einsum-3.1.0     | 54 KB     | ##################################### | 100% 
+google-pasta-0.2.0   | 46 KB     | ##################################### | 100% 
+cachetools-4.1.1     | 12 KB     | ##################################### | 100% 
+pyasn1-0.4.8         | 57 KB     | ##################################### | 100% 
+blinker-1.4          | 22 KB     | ##################################### | 100% 
+tensorboard-2.3.0    | 5.2 MB    | ##################################### | 100% 
+tensorflow-base-2.3. | 108.1 MB  | ##################################### | 100% 
+tensorflow-estimator | 271 KB    | ##################################### | 100% 
+pyopenssl-19.1.0     | 52 KB     | ##################################### | 100% 
+keras-preprocessing- | 37 KB     | ##################################### | 100% 
+async-timeout-3.0.1  | 12 KB     | ##################################### | 100% 
+grpcio-1.31.0        | 2.0 MB    | ##################################### | 100% 
+c-ares-1.17.1        | 108 KB    | ##################################### | 100% 
+_tflow_select-2.3.0  | 3 KB      | ##################################### | 100% 
+gast-0.3.3           | 14 KB     | ##################################### | 100% 
+tensorboard-plugin-w | 630 KB    | ##################################### | 100% 
+markdown-3.3.3       | 126 KB    | ##################################### | 100% 
+protobuf-3.13.0.1    | 636 KB    | ##################################### | 100% 
+wrapt-1.12.1         | 50 KB     | ##################################### | 100% 
+h5py-2.10.0          | 948 KB    | ##################################### | 100% 
+oauthlib-3.1.0       | 91 KB     | ##################################### | 100% 
+google-auth-1.23.0   | 61 KB     | ##################################### | 100% 
+multidict-4.7.6      | 67 KB     | ##################################### | 100% 
+chardet-3.0.4        | 175 KB    | ##################################### | 100% 
+brotlipy-0.7.0       | 323 KB    | ##################################### | 100% 
+hdf5-1.10.6          | 3.7 MB    | ##################################### | 100% 
+pyjwt-1.7.1          | 33 KB     | ##################################### | 100% 
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+#
+# To activate this environment, use
+#
+#     $ conda activate tf
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+(base) tdird@tdird-LC-F4572:~$ conda activate tf
+(tf) tdird@tdird-LC-F4572:~$ python main.py -tau 20 -model torch_dqn -env shtl3
+
